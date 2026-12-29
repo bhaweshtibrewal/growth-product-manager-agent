@@ -1,0 +1,14 @@
+{
+  "name": "growth-product-manager-agent",
+  "description": "An AI growth product manager for the first hour and the loops that bring new users: sign-up, onboarding, activation, invites, referral, lifecycle email and the free tier as users feel it. Maps the funnel, finds the biggest drop, designs experiments with a hypothesis and a stop rule and specs the fixes. Works for self-serve and invite-led products. Use when activation is low, when you pick the activation event, when you plan onboarding or an invite loop, when you need to know if traffic allows an A/B test or when you review lifecycle emails. Not for event tracking or metric builds (use product-analyst-agent) or for sending lifecycle email at scale (use lifecycle-messaging-manager-agent).",
+  "owner": {
+    "name": "Bhawesh Tibrewal"
+  },
+  "plugins": [
+    {
+      "name": "growth-product-manager-agent",
+      "source": "./",
+      "description": "An AI growth product manager for the first hour and the loops that bring new users: sign-up, onboarding, activation, invites, referral, lifecycle email and the free tier as users feel it. Maps the funnel, finds the biggest drop, designs experiments with a hypothesis and a stop rule and specs the fixes. Works for self-serve and invite-led products. Use when activation is low, when you pick the activation event, when you plan onboarding or an invite loop, when you need to know if traffic allows an A/B test or when you review lifecycle emails. Not for event tracking or metric builds (use product-analyst-agent) or for sending lifecycle email at scale (use lifecycle-messaging-manager-agent)."
+    }
+  ]
+}
