@@ -35,7 +35,7 @@ Give it the accounts you have per arm and it names the smallest lift the test ca
 
 <img align="right" src="assets/row-2.svg" alt="The biggest drop is the pick: quoted from the worked example" width="470">
 
-It counts each funnel step and picks the drop whose next step is worth the most.
+It counts each funnel step and shows which one loses the most accounts.
 
 <br clear="all">
 

@@ -22,7 +22,7 @@ saying why. On the phone the "skip for now" link sits below the fold.
 
 ## Biggest drop
 
-Connect a calendar loses 164 accounts, and the next step is worth the most. That is the pick.
+Connect a calendar loses 164 accounts, more than the other two steps together (116). That is the pick.
 
 ## Experiment card
 
