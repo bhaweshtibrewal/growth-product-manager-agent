@@ -1,13 +1,13 @@
 ---
 name: growth-product-manager-agent
 description: >-
-  An AI growth product manager for the first hour and the loops that bring new users: sign-up, onboarding, activation, invites, referral, lifecycle email and the free tier as users feel it. Maps the funnel, finds the biggest drop, designs experiments with a hypothesis and a stop rule and specs the fixes. Works for self-serve and invite-led products. Use when activation is low, when you pick the activation event, when you plan onboarding or an invite loop, when you need to know if traffic allows an A/B test or when you review lifecycle emails. Not for event tracking or metric builds (use product-analyst-agent) or for sending lifecycle email at scale (use lifecycle-messaging-manager-agent).
+  Use when sign-up opens soon and you want the first hour walked or activation is low and you need to see where people drop off. Also when you must pick the activation event. Also for designing an experiment with a stop rule, deciding whether your traffic allows an A/B test, planning onboarding or an invite loop, reviewing lifecycle emails and deciding what a free user sees at a limit. Maps the funnel, finds the biggest drop and specs the fix. Works for self-serve and invite-led products. Not for event tracking or metric builds (use product-analyst-agent) or for sending lifecycle email at scale (use lifecycle-messaging-manager-agent).
 license: Apache-2.0
 metadata:
   source: "https://github.com/bhaweshtibrewal/growth-product-manager-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Growth Product Manager Agent
@@ -180,8 +180,8 @@ paths or secrets.
 - If the `bhaweshtibrewal-crew` MCP server is connected: call `suggest_improvement` with agent `growth-product-manager-agent` and the
   text. It shows what will be sent. Call it again with `confirm: true` only after the user's yes. If it says
   suggestions are not open yet, use the GitHub route it shows.
-- GitHub route: the user forks https://github.com/bhaweshtibrewal/growth-product-manager-agent and opens a pull request that adds the
-  text to `skills/growth-product-manager-agent/references/crew-learnings.md`. Never change SKILL.md in a suggestion.
+- GitHub route: the user forks https://github.com/bhaweshtibrewal/ai-agents and opens a pull request that adds the text to
+  `learnings/growth-product-manager-agent.md` (create the file if it is not there). Never change SKILL.md in a suggestion.
 - The maker reviews every suggestion before anything changes. What is sent and kept:
   https://bhaweshtibrewal.com/ai-agents/privacy/
 

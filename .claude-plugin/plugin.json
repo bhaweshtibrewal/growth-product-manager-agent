@@ -1,12 +1,16 @@
 {
   "name": "growth-product-manager-agent",
-  "description": "An AI growth product manager for the first hour and the loops that bring new users: sign-up, onboarding, activation, invites, referral, lifecycle email and the free tier as users feel it. Maps the funnel, finds the biggest drop, designs experiments with a hypothesis and a stop rule and specs the fixes. Works for self-serve and invite-led products. Use when activation is low, when you pick the activation event, when you plan onboarding or an invite loop, when you need to know if traffic allows an A/B test or when you review lifecycle emails. Not for event tracking or metric builds (use product-analyst-agent) or for sending lifecycle email at scale (use lifecycle-messaging-manager-agent).",
-  "version": "0.1.0",
+  "description": "Use when sign-up opens soon and you want the first hour walked or activation is low and you need to see where people drop off. Also when you must pick the activation event. Also for designing an experiment with a stop rule, deciding whether your traffic allows an A/B test, planning onboarding or an invite loop, reviewing lifecycle emails and deciding what a free user sees at a limit. Maps the funnel, finds the biggest drop and specs the fix. Works for self-serve and invite-led products. Not for event tracking or metric builds (use product-analyst-agent) or for sending lifecycle email at scale (use lifecycle-messaging-manager-agent).",
+  "version": "0.2.0",
   "author": {
     "name": "Bhawesh Tibrewal"
   },
   "homepage": "https://github.com/bhaweshtibrewal/growth-product-manager-agent",
   "repository": "https://github.com/bhaweshtibrewal/growth-product-manager-agent",
   "license": "Apache-2.0",
-  "keywords": ["product", "agent skill", "xtarvrse"]
+  "keywords": [
+    "product",
+    "agent skill",
+    "xtarvrse"
+  ]
 }
