@@ -2,6 +2,13 @@
 
 All notable changes to Growth Product Manager are listed here. Versions follow semantic versioning.
 
+## v0.4.1
+
+- Fixed: `--monthly 0` printed no traffic line and no verdict. It now says there is too little traffic.
+- Fixed: a negative `--monthly` printed a negative number of months. It is an error now.
+- Fixed: an `--alpha` above 1 was accepted and gave a sample size that was too small. Alpha and power must be between 0 and 1.
+- `SKILL.md` and the README now say what the script does not see.
+
 ## v0.4.0
 
 - The worked example is corrected: what it says now follows from its own numbers and sources.

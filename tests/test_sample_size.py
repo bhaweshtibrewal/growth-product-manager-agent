@@ -36,3 +36,23 @@ def test_cli_verdict(capsys=None):
     with contextlib.redirect_stdout(buf):
         assert ss.main(["n", "--base", "0.4", "--target", "0.45", "--monthly", "40"]) == 0
     assert "too little traffic" in buf.getvalue()
+
+
+def cli(*args):
+    import contextlib, io
+    out = io.StringIO()
+    with contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
+        code = ss.main(["n", "--base", "0.4", "--target", "0.6", "--profile", "/none/profile.md", *args])
+    return code, out.getvalue()
+
+
+def test_no_traffic_is_a_verdict_not_silence():
+    code, out = cli("--monthly", "0")
+    assert code == 0 and "VERDICT: too little traffic" in out, out
+    assert "VERDICT" not in cli()[1] and "VERDICT" not in cli("--monthly", "1000")[1]
+
+
+def test_impossible_traffic_alpha_and_power_are_errors():
+    for args in (("--monthly", "-100"), ("--monthly", "nan"), ("--alpha", "1.5"), ("--alpha", "5"), ("--power", "80")):
+        code, out = cli(*args)
+        assert code == 2 and "error" in out and "per arm" not in out, (args, out)
