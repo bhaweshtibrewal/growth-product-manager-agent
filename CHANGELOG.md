@@ -2,6 +2,12 @@
 
 All notable changes to Growth Product Manager are listed here. Versions follow semantic versioning.
 
+## v0.4.2
+
+- The page has a new title: "Growth Product Manager: see where new users give up and what to test". What it runs in stands in the first line under it.
+- New part "Make this agent better": how to report a wrong answer or change the text in the browser, without a terminal.
+- `tools/check_repo.py` is the crew's current copy.
+
 ## v0.4.1
 
 - Fixed: `--monthly 0` printed no traffic line and no verdict. It now says there is too little traffic.
