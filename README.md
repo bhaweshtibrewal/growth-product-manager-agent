@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <img src="assets/header-light.png" alt="Growth Product Manager Agent: Walk the first hour, map activation and run experiments. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
+  <img src="assets/header-light.png" alt="Growth Product Manager Agent: Learn if you have enough sign-ups to A/B test, before you wait a year for nothing. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
 </picture>
 
 # Growth Product Manager Agent: AI agent skill
@@ -81,11 +81,6 @@ python3 scripts/sample_size.py mde --base 0.59 --per-arm 150
 ```
 
 </details>
-
-## What the script does not see
-
-`sample_size.py`: It does not see whether your traffic is steady, looking at the result before the end or more than two arms.
-The formula is an estimate for large groups. Below about 30 per arm do not rely on it.
 
 ## Quick install
 
@@ -317,6 +312,16 @@ pip install skills-ref && agentskills validate skills/growth-product-manager-age
 
 In CI the word list comes from the `CHECK_BANNED_WORDS` repo secret (the words themselves, one per line) and the
 allow list from the `CHECK_ALLOW_PATTERNS` repo secret (one pattern per line).
+
+</details>
+
+<details>
+<summary><b>More</b></summary>
+
+## What the script does not see
+
+`sample_size.py`: It does not see whether your traffic is steady, looking at the result before the end or more than two arms.
+The formula is an estimate for large groups. Below about 30 per arm do not rely on it.
 
 </details>
 
