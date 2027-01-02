@@ -2,6 +2,11 @@
 
 All notable changes to Growth Product Manager are listed here. Versions follow semantic versioning.
 
+## v0.4.3
+
+- The public text no longer names specific AI tools: it says any AI assistant or agent.
+- The checks on GitHub also run on Python 3.9, the Python that comes with a Mac.
+
 ## v0.4.2
 
 - The page has a new title: "Growth Product Manager: see where new users give up and what to test". What it runs in stands in the first line under it.

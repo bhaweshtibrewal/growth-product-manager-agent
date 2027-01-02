@@ -1,5 +1,5 @@
 {
-  "description": "Growth Product Manager Agent: a free, open-source AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It owns the first hour and the loops that bring new users: sign-up, onboarding, activation, invites, referral, lifecycle email and the free tier as users feel it. Apache-2.0.",
+  "description": "Growth Product Manager Agent: a free, open-source AI agent skill for any AI assistant or agent. It owns the first hour and the loops that bring new users: sign-up, onboarding, activation, invites, referral, lifecycle email and the free tier as users feel it. Apache-2.0.",
   "homepage": "https://bhaweshtibrewal.com/ai-agents/growth-product-manager-agent/",
   "topics": [
     "growth",
@@ -12,16 +12,13 @@
     "conversion-optimization",
     "user-onboarding",
     "agent-skills",
-    "claude-skills",
-    "claude-code-skill",
     "open-source",
-    "codex-skills",
-    "chatgpt-skills",
-    "gemini-skills",
-    "cursor-skills",
-    "copilot-skills",
     "ai-agent-skills",
-    "xtarvrse"
+    "xtarvrse",
+    "ai-assistant",
+    "agent-skill",
+    "skill-md",
+    "ai-coding-agent"
   ],
   "social_preview": "assets/social-preview.png"
 }
