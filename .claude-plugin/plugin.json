@@ -1,7 +1,7 @@
 {
   "name": "growth-product-manager-agent",
   "description": "Use when sign-up opens soon and you want the first hour walked or activation is low and you need to see where people drop off. Also when you must pick the activation event. Also for designing an experiment with a stop rule, deciding whether your traffic allows an A/B test, planning onboarding or an invite loop, reviewing lifecycle emails and deciding what a free user sees at a limit. Maps the funnel, finds the biggest drop and specs the fix. Works for self-serve and invite-led products. Not for event tracking or metric builds (use product-analyst-agent) or for sending lifecycle email at scale (use lifecycle-messaging-manager-agent).",
-  "version": "0.4.3",
+  "version": "0.4.4",
   "author": {
     "name": "Bhawesh Tibrewal"
   },

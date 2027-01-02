@@ -2,6 +2,10 @@
 
 All notable changes to Growth Product Manager are listed here. Versions follow semantic versioning.
 
+## v0.4.4
+
+- Fixed: a saved answer from `.crew/` won over an option that you typed in its short form. Typing the start of an option now counts the same as typing it in full.
+
 ## v0.4.3
 
 - The public text no longer names specific AI tools: it says any AI assistant or agent.

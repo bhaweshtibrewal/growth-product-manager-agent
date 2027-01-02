@@ -7,7 +7,7 @@ metadata:
   source: "https://github.com/bhaweshtibrewal/growth-product-manager-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.4.3"
+  version: "0.4.4"
 ---
 
 # Growth Product Manager Agent
